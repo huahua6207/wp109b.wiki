@@ -14,9 +14,9 @@
 </html>
 ```
 
-##markdown
+## markdown
 
-*[維基百科範例](wiki.md)
+* [維基百科範例](wiki.md)
 
 ```md
 # 一级標題
